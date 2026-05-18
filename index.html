@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Person Object</title>
+</head>
+<body>
+
+<h2>Person Object Properties</h2>
+
+<div id="output"></div>
+
+<script>
+var Person = {
+    firstName : "Tony",
+    lastName : "Lee",
+    age : 50,
+    eyeColor : "Blue"
+};
+
+let text = "";
+
+// list all properties
+for (let key in Person) {
+    text += key + " : " + Person[key] + "<br>";
+}
+
+text += "<br><b>After deleting age property:</b><br>";
+
+// delete age property
+delete Person.age;
+
+// print object again
+for (let key in Person) {
+    text += key + " : " + Person[key] + "<br>";
+}
+
+document.getElementById("output").innerHTML = text;
+</script>
+
+</body>
+</html>
